@@ -1,1 +1,1 @@
-put in picture
+Bellow is a picture of what we were able to display. 
