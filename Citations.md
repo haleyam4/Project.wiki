@@ -1,1 +1,1 @@
-put in citations
+Jacob Gardner was kind enough to introduce us to the way he knew how to code this type of module. He showed us an taught us and helped us creating our own.
