@@ -1,1 +1,2 @@
 Jacob Gardner was kind enough to introduce us to the way he knew how to code this type of module like our map.v file. He showed us how to and helped us creating our own.
+The VGA module we did not write on our own. We were sent these files by Blake Apathy who we believe received it from another person as well. We believe the person who created this VGA is Chris but we are not sure.
