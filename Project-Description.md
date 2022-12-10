@@ -1,1 +1,13 @@
-Add description
+(Definitely reread all of this. I typed it while driving. There’s a part where I start naming off the VGA file names and I forgot the exact name of 2 of them. I need you to fix it to the right names)
+
+
+
+(Add whatever you think needs to be added also and take out something if you don’t think it belongs just tell me what it was if you do)
+
+
+
+-—>——>——>——>——>—>——>——>—-->
+
+
+
+Our design contains 3 main parts. The Project.v file is our top module. It is our top module because it is the file that is used to import all other needed elements from different files/modules. It is the file that creates our finished product. Next would be our map.v file which is the file that creates the display orientation. The different color border and small box you see all comes from this file. They were created in our map.v file and then called from our Project.v file. Inside our map.v file we have a finite state machine that enters a series of different states in order to create the graphic display you see. We wished to make the small white box in the top left corner a movable character, but after many different attempts we were unable to accomplish this. This file is responsible for all our drawing and creating graphics in our design. I do admit though we did receive a little help creating the contents of this module. Jacob Gardner was kind enough to introduce us to the way he knew how to code this type of module. He showed us an taught us and helped us creating our own. Aside from that, a few more files remain in our folder. The rest of them are apart of the VGA module.  The VGA module is what actually makes it possible to display on the computer screen. It is actually a VGA cord that is plugged into both the FPGA board and the the computer.  This cord and VGA module along with the correct setting set on one of the desktop monitors is what allows us to display to the screen. Again our top module, project.v, is what calls this module and executes it’s code to be able to print that of what’s inside our map.v file. The VGA module consists of 4 different files.  The files include: vga_adapter.v, vga_controller.v, vga_I_FORGET_NAME_OF_THIS_ONE, and lastly vgapll.v   (Idk if that’s the name of last one either I forget the pll one and the 3 word one —> look into this). This VGA module we did not write on our own. We were sent these files by Blake Apathy who I believe received it from another person as well. I believe the kid’s name who created this VGA  is Chris but I am not sure. This would conclude all the files tht are in our project folder. This concludes the description of our design. 
